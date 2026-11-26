@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Artefactos locales de vcpkg y CMake (no se versionan)
+vcpkg_installed/
+CMakeCache.txt
+CMakeFiles/
+/build/
+/out/
+x64/
+.vs/
